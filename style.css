@@ -1,0 +1,58 @@
+body {
+  font-size: 20px;
+}
+
+.btn {
+  border: 1px solid black;
+  color: #1A3A3A;
+}
+.btn:hover {
+  background-color: #DCCFEC;
+}
+.btn {
+  border-radius: 50px;
+  background-color: #ddc4dd;
+  width: 130px;
+  height: 70px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(40%, 60%) rotate(-20deg);
+}
+
+.card__title {
+  font-size: 28px;
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translateX(-270px) rotate(-90deg);
+}
+.card__description {
+  border: 1px solid black;
+  color: #1A3A3A;
+  background-color: rgb(200, 224, 237);
+  width: 200px;
+  font-size: 15px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-80%, 100%);
+  text-align: center;
+}
+.card {
+  background-color: rgba(226, 252, 148, 0.699);
+  height: 450px;
+  width: 450px;
+  position: relative;
+}
+
+.pic {
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -70%);
+}
+
+/*# sourceMappingURL=style.css.map */
